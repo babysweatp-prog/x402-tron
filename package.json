@@ -1,0 +1,51 @@
+{
+  "name": "@erudite-intelligence/x402-tron",
+  "version": "1.0.0",
+  "description": "x402 payment scheme plugin for Tron (TRC-20 USDT) — enables x402 agentic payments on the Tron network via TronTransferAuthorization wrapper contract",
+  "author": "Erudite Intelligence LLC",
+  "license": "MIT",
+  "keywords": [
+    "x402",
+    "tron",
+    "trc20",
+    "usdt",
+    "payments",
+    "agentic",
+    "ai-payments",
+    "stablecoin",
+    "facilitator"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./exact/server": "./dist/exact/server.js",
+    "./exact/client": "./dist/exact/client.js",
+    "./types": "./dist/types/index.js"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@types/elliptic": "^6.4.18",
+    "elliptic": "^6.6.1",
+    "tronweb": "^6.0.0"
+  },
+  "peerDependencies": {
+    "@x402/core": ">=0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/erudite-intelligence/x402-tron"
+  }
+}
